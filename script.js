@@ -213,7 +213,7 @@
     if (emptyState) emptyState.hidden = true;
     target.hidden = false;
     const fragment = document.createDocumentFragment();
-    items.filter((item) => item.status === "verified").forEach((item) => {
+    items.filter((item) => item.status === "verified" && typeof item.source === "string" && /^https:\/\//.test(item.source)).forEach((item) => {
       const article = element("article", "achievement-record");
       const meta = element("div", "achievement-record-meta");
       meta.append(element("span", "", item.category), element("time", "", item.date));
