@@ -4,7 +4,7 @@ Website institucional do clube de xadrez do Liceu n.º 1002 Eiffel do Dande.
 
 ## Arquitectura do site
 
-O conteúdo está separado em páginas HTML próprias, ligadas por uma navegação lateral comum:
+O conteúdo está separado em páginas HTML próprias, ligadas por uma navegação superior comum e menu lateral complementar:
 
 - `index.html` — página inicial e visão geral.
 - `clube.html` — identidade, missão e valores.
@@ -21,7 +21,7 @@ O conteúdo está separado em páginas HTML próprias, ligadas por uma navegaç�
 - Símbolo vetorial original com sinal de exclamação, cavalo de xadrez e Torre Eiffel.
 - Tipografia editorial com Bodoni Moda nos títulos e DM Sans nos textos funcionais.
 - Folha de estilos única e sistema comum de espaçamento e botões.
-- Navegação lateral acessível, responsiva e consistente entre páginas.
+- Navegação superior persistente, menu lateral complementar acessível e responsivo, com estrutura comum entre páginas.
 
 ## Conteúdo e integridade
 
