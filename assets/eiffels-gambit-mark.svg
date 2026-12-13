@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-labelledby="title desc">
-<title id="title">Eiffel's Gambit</title><desc id="desc">Símbolo do clube com sinal de exclamação, cavalo de xadrez e Torre Eiffel.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 435" role="img" aria-labelledby="title desc">
+<title id="title">Eiffel's Gambit</title><desc id="desc">Sinal de exclamação em círculo verde, cavalo de xadrez e Torre Eiffel em branco.</desc>
 <circle cx="125" cy="240" r="112" fill="#07584f"/>
 <path d="M78 145 109 140 124 270 94 275Z M142 134 173 130 190 259 160 264Z" fill="#fff"/>
 <path d="M91 293 119 288 126 319 98 324Z M157 279 185 275 192 306 164 311Z" fill="#fff"/>
@@ -15,5 +15,5 @@
 <path d="M377 351 358 390 M423 351 442 390 M337 390 319 430 M463 390 481 430"/>
 </g>
 <g fill="#fff"><path d="M391 50h18v9h-18z M394 36h12v14h-12z M398 19h4v18h-4z M389 8h22v8h-22z"/></g>
-<text x="250" y="457" fill="#fff" text-anchor="middle" font-family="Georgia,serif" font-size="48" font-weight="bold">Eiffel's Gambit</text>
+
 </svg>
