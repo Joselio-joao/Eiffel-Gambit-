@@ -500,3 +500,60 @@ h1,h2,h3{color:inherit}
   html{scroll-behavior:auto}
   *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
+
+/* Acções: links funcionais apresentados como botões, sem ícones decorativos. */
+a.action-link{
+  min-height:46px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:0;
+  width:fit-content;
+  max-width:100%;
+  padding:0 18px;
+  border:1px solid var(--line);
+  border-radius:4px;
+  background:var(--paper);
+  color:var(--green-dark);
+  font-family:var(--text);
+  font-size:12px;
+  font-weight:700;
+  line-height:1.25;
+  letter-spacing:0;
+  text-decoration:none;
+  transition:background .18s,border-color .18s,color .18s;
+}
+a.action-link:hover{
+  background:var(--soft);
+  border-color:var(--green);
+  color:var(--green);
+  transform:none;
+}
+a.action-link:focus-visible{
+  outline:3px solid #78a99a;
+  outline-offset:3px;
+}
+.footer-contact a.action-link{
+  display:inline-flex;
+  margin-top:8px;
+}
+.achievement-submit.action-link{
+  min-height:46px;
+  padding:0 18px;
+  border:1px solid rgba(255,255,255,.35);
+  background:transparent;
+  color:#fff;
+}
+.achievement-submit.action-link:hover{
+  background:rgba(255,255,255,.08);
+  border-color:#78a99a;
+  color:#fff;
+}
+#privacy-link.action-link{
+  min-height:38px;
+  padding:0 13px;
+  font-size:11px;
+}
+@media(max-width:680px){
+  a.action-link{min-height:48px;padding:0 16px;font-size:12px}
+}
