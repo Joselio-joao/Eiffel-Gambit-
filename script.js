@@ -35,6 +35,7 @@
   }
 
   function closeMenu({ restoreFocus = false } = {}) {
+    if (!mobileNavigation.matches) return;
     const wasOpen = navigation?.classList.contains("open");
     navigation?.classList.remove("open");
     document.body.classList.remove("nav-open");
@@ -50,7 +51,7 @@
   }
 
   function openMenu() {
-    if (!navigation || navigation.classList.contains("open")) return;
+    if (!mobileNavigation.matches || !navigation || navigation.classList.contains("open")) return;
     focusBeforeMenu = document.activeElement;
     lockPageScroll();
     navigation.inert = false;
@@ -63,11 +64,29 @@
     $(".nav-close")?.focus();
   }
 
-  if (navigation) {
-    navigation.inert = true;
-    navigation.setAttribute("aria-hidden", "true");
+  const mobileNavigation = window.matchMedia("(max-width: 820px)");
+
+  function syncNavigationMode() {
+    if (!navigation) return;
+    if (mobileNavigation.matches) {
+      navigation.inert = !navigation.classList.contains("open");
+      navigation.setAttribute("aria-hidden", String(!navigation.classList.contains("open")));
+      if (backdrop) backdrop.hidden = !navigation.classList.contains("open");
+    } else {
+      navigation.classList.remove("open");
+      navigation.inert = false;
+      navigation.setAttribute("aria-hidden", "false");
+      document.body.classList.remove("nav-open");
+      if (backdrop) backdrop.hidden = true;
+      menuButton?.setAttribute("aria-expanded", "false");
+    }
   }
+
+  syncNavigationMode();
+  mobileNavigation.addEventListener?.("change", syncNavigationMode);
+
   menuButton?.addEventListener("click", () => {
+    if (!mobileNavigation.matches) return;
     if (navigation?.classList.contains("open")) closeMenu({ restoreFocus: true });
     else openMenu();
   });
@@ -255,16 +274,49 @@
       if (!response.ok) throw new Error("HTTP " + response.status);
       const data = await response.json();
       const keys = ["projects", "milestones", "achievements", "goals", "notices"];
-      if (data.schemaVersion !== 1 || keys.some((key) => !Array.isArray(data[key]))) {
+      if (!data || data.schemaVersion !== 1 || keys.some((key) => !Array.isArray(data[key]))) {
         throw new Error("Estrutura de conteúdo inválida.");
       }
+
+      const requiredFields = {
+        projects: ["title", "description", "status"],
+        milestones: ["dateLabel", "title", "description", "state"],
+        achievements: ["date", "title", "description", "category", "source"],
+        goals: ["title", "description"],
+        notices: ["category", "title", "description", "status"]
+      };
+      for (const key of keys) {
+        const seen = new Set();
+        for (const item of data[key]) {
+          if (!item || typeof item !== "object" || Array.isArray(item)) {
+            throw new Error("Registo inválido em " + key + ".");
+          }
+          if (typeof item.id !== "string" || !item.id.trim() || seen.has(item.id)) {
+            throw new Error("Identificador vazio ou repetido em " + key + ".");
+          }
+          seen.add(item.id);
+          for (const field of requiredFields[key]) {
+            if (typeof item[field] !== "string" || !item[field].trim()) {
+              throw new Error("Campo " + field + " inválido em " + key + ".");
+            }
+          }
+          if (key === "achievements") {
+            let source;
+            try { source = new URL(item.source); } catch { throw new Error("Fonte de conquista inválida."); }
+            if (item.status !== "verified" || source.protocol !== "https:") {
+              throw new Error("Conquista não verificada ou fonte não segura.");
+            }
+          }
+        }
+      }
+
       renderProjects(data.projects);
       renderMilestones(data.milestones);
       renderGoals(data.goals);
       renderAchievements(data.achievements);
       renderNotices(data.notices);
-    } catch (_) {
-      /* O conteúdo HTML inicial permanece disponível se a fonte de dados falhar. */
+    } catch (error) {
+      console.error("Não foi possível carregar os dados do clube. O conteúdo HTML de reserva foi mantido.", error);
     }
   }
 
