@@ -18,6 +18,15 @@ test("registos públicos têm identificadores únicos e campos completos", () =>
   }
 });
 
+test("cada página tem exactamente um h1 e idioma definido", () => {
+  for (const path of pages) {
+    const html = htmlPages[path];
+    assert.equal([...html.matchAll(/<h1\\b/gi)].length, 1, path+" deve ter um único h1");
+    assert.match(html, /<html\\b[^>]*\\blang="pt-AO"/i);
+    assert.match(html, /<title>[^<]+<\\/title>/i);
+  }
+});
+
 test("formação é um projecto e não uma página autónoma", () => {
   assert.ok(data.projects.some((item) => item.id === "formacao-xadrez-estrategico"));
   assert.match(htmlPages["projetos.html"], /id="formacao-xadrez-estrategico"/);
