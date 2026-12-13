@@ -48,7 +48,7 @@ for (const match of html.matchAll(/\b(?:src|href)="([^"]+)"/g)) {
   if (!clean || clean.endsWith("/")) continue;
   try { await access(resolve(root, clean)); } catch { fail("Ficheiro local inexistente: " + target); }
 }
-for (const required of [":focus-visible", "prefers-reduced-motion", "--section-space:88px"]) if (!css.includes(required)) fail("CSS sem regra obrigatória: " + required);
+for (const required of [":focus-visible", "prefers-reduced-motion", "--section:clamp", "--space-1:8px", "--space-2:16px", "--space-3:24px", "--space-4:32px", "--space-5:48px", "--logo-serif:'Bodoni Moda'", "min-height:48px"]) if (!css.includes(required)) fail("CSS sem regra obrigatória: " + required);
 for (const forbidden of ["transition: all", "animation: pulseGlow", "animation: pulseGlow 3s infinite"]) if (css.includes(forbidden)) fail("Padrão visual proibido: " + forbidden);
 for (const forbidden of ["innerHTML", "outerHTML", "document.write(", "eval("]) if (js.includes(forbidden)) fail("JavaScript contém um sink inseguro: " + forbidden);
 if (!js.includes("textContent") || !js.includes("createElement")) fail("Renderização dinâmica deve usar APIs DOM seguras.");
