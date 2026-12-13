@@ -1,7 +1,7 @@
 name: Propor actualização do clube
 description: Enviar uma proposta de projecto, marco, conquista, meta ou aviso para revisão da Direcção.
 title: "[Conteúdo] "
-labels: ["content-review"]
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
