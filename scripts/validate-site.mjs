@@ -53,5 +53,8 @@ for (const forbidden of ["transition: all", "animation: pulseGlow", "animation: 
 for (const forbidden of ["innerHTML", "outerHTML", "document.write(", "eval("]) if (js.includes(forbidden)) fail("JavaScript contém um sink inseguro: " + forbidden);
 if (!js.includes("textContent") || !js.includes("createElement")) fail("Renderização dinâmica deve usar APIs DOM seguras.");
 if (!html.includes('property="og:title"') || !html.includes('name="description"')) fail("Metadados de partilha/descrição em falta.");
+for (const link of html.matchAll(/<a\b[^>]*target="_blank"[^>]*>/gi)) {
+  if (!/\brel="[^"]*noopener[^"]*"/.test(link[0])) fail("Link externo sem rel=noopener: " + link[0]);
+}
 
 if (!process.exitCode) console.log("Site validado: " + Object.keys(content).length + " secções de dados, " + content.projects.length + " projectos, " + content.goals.length + " metas e " + content.notices.length + " avisos.");
