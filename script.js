@@ -3,17 +3,30 @@
   const $ = (selector, root = document) => root.querySelector(selector);
   const menuButton = $(".menu-toggle");
   const navigation = $("#site-nav");
+  const backdrop = $(".nav-backdrop");
   function closeMenu() {
     navigation?.classList.remove("open");
+    document.body.classList.remove("nav-open");
     menuButton?.setAttribute("aria-expanded", "false");
     menuButton?.setAttribute("aria-label", "Abrir navegação");
+    navigation?.setAttribute("aria-hidden", "true");
+    if (backdrop) backdrop.hidden = true;
+  }
+  function openMenu() {
+    navigation?.classList.add("open");
+    document.body.classList.add("nav-open");
+    menuButton?.setAttribute("aria-expanded", "true");
+    menuButton?.setAttribute("aria-label", "Fechar navegação");
+    navigation?.setAttribute("aria-hidden", "false");
+    if (backdrop) backdrop.hidden = false;
+    $(".nav-close")?.focus();
   }
   menuButton?.addEventListener("click", () => {
-    const open = !navigation.classList.contains("open");
-    navigation.classList.toggle("open", open);
-    menuButton.setAttribute("aria-expanded", String(open));
-    menuButton.setAttribute("aria-label", open ? "Fechar navegação" : "Abrir navegação");
+    if (navigation?.classList.contains("open")) closeMenu();
+    else openMenu();
   });
+  $(".nav-close")?.addEventListener("click", closeMenu);
+  backdrop?.addEventListener("click", closeMenu);
   navigation?.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
   document.addEventListener("keydown", event => {
     if (event.key === "Escape") {
