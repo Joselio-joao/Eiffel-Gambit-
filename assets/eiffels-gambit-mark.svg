@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc"><title id="title">Eiffel's Gambit</title><desc id="desc">Símbolo geométrico verde com uma peça de cavalo de xadrez branca.</desc><rect x="5" y="5" width="118" height="118" rx="28" fill="#07584f"/><path d="M35 94V38h22c18 0 29 9 29 24 0 12-7 20-18 23l19 9H65L49 77v17H35Zm14-29h8c9 0 14-4 14-12s-5-12-14-12h-8v24Z" fill="#fff"/><path d="M83 35c8 0 14 5 15 13 0 6-3 10-8 13l-1 11H74l3-13c-5-4-7-9-7-14 0-6 5-10 13-10Z" fill="#fff"/><circle cx="89" cy="47" r="2.8" fill="#07584f"/><path d="M75 74h17l5 10H69l6-10Z" fill="#fff"/><path d="M67 91h33" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+<title id="title">Eiffel's Gambit</title><desc id="desc">Símbolo geométrico de um cavalo de xadrez e da Torre Eiffel.</desc>
+<circle cx="60" cy="60" r="56" fill="#07584f"/>
+<path d="M28 88 35 68 43 54 43 39 53 27 70 23 82 29 76 39 65 42 60 53 70 60 83 57 91 63 84 72 73 76 68 91Z" fill="#fff"/>
+<path d="M44 39 56 31 67 31 61 41 51 46Z" fill="#07584f"/>
+<circle cx="70" cy="48" r="2.8" fill="#07584f"/>
+<path d="M77 91 87 91 83 76 91 76 86 91 96 91 84 59 78 59 70 91Z" fill="none" stroke="#c8ddd4" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
+<path d="M74 76h17M76 68h13M78 59h9M81 50h5M83 43h2M75 91h25" fill="none" stroke="#c8ddd4" stroke-width="2.4"/>
+</svg>
