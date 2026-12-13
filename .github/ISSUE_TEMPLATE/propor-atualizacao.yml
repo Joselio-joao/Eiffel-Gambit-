@@ -1,0 +1,60 @@
+name: Propor actualização do clube
+description: Enviar uma proposta de projecto, marco, conquista, meta ou aviso para revisão da Direcção.
+title: "[Conteúdo] "
+labels: ["content-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        As propostas não são publicadas automaticamente. A Direcção irá verificar o conteúdo e as fontes antes de qualquer alteração no site.
+  - type: dropdown
+    id: section
+    attributes:
+      label: Secção
+      options:
+        - Projectos
+        - Evolução
+        - Conquistas
+        - Metas
+        - Avisos
+        - Outra
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Título
+      placeholder: Título curto e claro
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Descrição e contexto
+      description: Explica o que deve ser acrescentado ou corrigido.
+      render: markdown
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Data (se aplicável)
+      description: Usa AAAA-MM-DD. Não inventes uma data quando não for conhecida.
+      placeholder: "2026-12-13"
+    validations:
+      required: false
+  - type: input
+    id: source
+    attributes:
+      label: Fonte verificável
+      description: Obrigatória para conquistas, resultados, prémios e participações.
+      placeholder: https://...
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmação
+      options:
+        - label: Confirmo que a informação não contém dados pessoais privados e que a fonte indicada é legítima.
+          required: true
