@@ -48,7 +48,7 @@ img{display:block;max-width:100%}
 .nav-close{display:grid;place-items:center;align-self:flex-end;width:44px;height:44px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font-size:25px;cursor:pointer}
 .nav-caption{margin:28px 0 16px;color:var(--green);font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
 .site-nav>a{min-height:48px;padding:14px 12px;display:flex;align-items:center;border-bottom:1px solid #edf0ed;border-radius:6px;font-size:14px;font-weight:600;color:#3d4942;transition:background .16s,color .16s}
-.site-nav>a:hover,.site-nav>a[aria-current="location"]{background:#eef5f1;color:var(--green-dark)}
+.site-nav>a:hover,.site-nav>a[aria-current="location"],.site-nav>a[aria-current="page"]{background:#eef5f1;color:var(--green-dark)}
 .nav-divider{height:1px;margin:18px 0;background:var(--line)}
 .nav-backdrop{position:fixed;inset:0;z-index:70;border:0;background:rgba(3,18,15,.52);cursor:pointer}
 .hero{min-height:610px;background:var(--green-deep);color:#fff;position:relative;overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(28px,5vw,72px);padding:72px max(var(--gutter),calc((100% - var(--page))/2)) 104px}
