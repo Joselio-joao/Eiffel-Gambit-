@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-13",
+  "projects": [
+    {
+      "id": "liga-interna",
+      "title": "Liga interna",
+      "description": "Organizar partidas e classificações entre membros, com regras claras e registo de resultados.",
+      "status": "proposal"
+    },
+    {
+      "id": "encontros-escolares",
+      "title": "Encontros inter-escolares",
+      "description": "Criar pontes com outros clubes e promover jogos amigáveis entre escolas.",
+      "status": "proposal"
+    },
+    {
+      "id": "escola-xadrez",
+      "title": "Escola de xadrez",
+      "description": "Momentos de iniciação para novos jogadores e partilha de conhecimento entre membros.",
+      "status": "proposal"
+    },
+    {
+      "id": "biblioteca-partidas",
+      "title": "Biblioteca de partidas",
+      "description": "Reunir partidas comentadas, exercícios e materiais de estudo úteis para os membros.",
+      "status": "proposal"
+    },
+    {
+      "id": "torneio-eiffel",
+      "title": "Torneio Eiffel Gambit",
+      "description": "Preparar uma competição do clube com regulamento, calendário e resultados publicados.",
+      "status": "proposal"
+    },
+    {
+      "id": "xadrez-comunidade",
+      "title": "Xadrez e comunidade",
+      "description": "Usar demonstrações e sessões abertas para apresentar o xadrez à comunidade escolar.",
+      "status": "proposal"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "identidade-estrutura",
+      "dateLabel": "2026",
+      "title": "Identidade e estrutura",
+      "description": "Consolidação da identidade Eiffel's Gambit e organização da presença institucional do clube.",
+      "state": "current"
+    },
+    {
+      "id": "participacao",
+      "dateLabel": "PRÓXIMO",
+      "title": "Mais actividade, mais participação",
+      "description": "Registar encontros, iniciativas, evolução dos membros e participação em eventos à medida que forem confirmados.",
+      "state": "planned"
+    },
+    {
+      "id": "ligacao-comunidades",
+      "dateLabel": "FUTURO",
+      "title": "Ligação a outras comunidades",
+      "description": "Desenvolver oportunidades de intercâmbio, jogos amigáveis e colaboração com outros clubes e escolas.",
+      "state": "future"
+    }
+  ],
+  "achievements": [],
+  "goals": [
+    {
+      "id": "comunidade",
+      "title": "Consolidar a comunidade",
+      "description": "Reforçar a participação, integração e continuidade dos membros."
+    },
+    {
+      "id": "nivel-jogo",
+      "title": "Melhorar o nível de jogo",
+      "description": "Incentivar estudo, prática regular e análise de partidas."
+    },
+    {
+      "id": "competicao",
+      "title": "Competir com preparação",
+      "description": "Preparar os membros para torneios e encontros de xadrez."
+    },
+    {
+      "id": "parcerias",
+      "title": "Criar parcerias",
+      "description": "Estabelecer ligações com escolas, clubes e organizações."
+    },
+    {
+      "id": "visibilidade",
+      "title": "Dar visibilidade ao percurso",
+      "description": "Documentar actividades, resultados e histórias dos membros."
+    },
+    {
+      "id": "impacto",
+      "title": "Expandir o impacto",
+      "description": "Levar o xadrez a mais estudantes e iniciativas da comunidade."
+    }
+  ],
+  "notices": [
+    {
+      "id": "sem-actividade",
+      "category": "ACTIVIDADES",
+      "title": "Segunda-feira — sem actividade",
+      "description": "Não haverá treino nesta segunda-feira. O clube não realiza treinos na véspera de Batismo.",
+      "status": "published"
+    },
+    {
+      "id": "reuniao-pos-batismo",
+      "category": "REUNIÃO · MEMBROS",
+      "title": "Reunião geral pós-Batismo",
+      "description": "Reunião para renovação de membros antigos e adesão de novos membros. Quem pretende continuar no clube deverá estar presente.",
+      "status": "published"
+    },
+    {
+      "id": "avaliacoes",
+      "category": "AVALIAÇÃO · MEMBROS",
+      "title": "Castings para remoção",
+      "description": "As avaliações relativas à remoção de membros com baixo rendimento serão realizadas na semana após o Batismo, depois da reunião de renovação.",
+      "status": "published"
+    }
+  ]
+}
