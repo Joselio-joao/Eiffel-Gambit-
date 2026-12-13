@@ -75,6 +75,25 @@
   backdrop?.addEventListener("click", () => closeMenu({ restoreFocus: true }));
   navigation?.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => closeMenu()));
 
+  const sectionLinks = [...(navigation?.querySelectorAll('a[href^="#"]') || [])];
+  const trackedSections = sectionLinks
+    .map((link) => document.querySelector(link.getAttribute("href")))
+    .filter(Boolean);
+
+  if ("IntersectionObserver" in window && trackedSections.length) {
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        sectionLinks.forEach((link) => {
+          const active = link.getAttribute("href") === "#" + entry.target.id;
+          if (active) link.setAttribute("aria-current", "location");
+          else link.removeAttribute("aria-current");
+        });
+      });
+    }, { rootMargin: "-22% 0px -68% 0px", threshold: 0 });
+    trackedSections.forEach((section) => sectionObserver.observe(section));
+  }
+
   function closePrivacy({ restoreFocus = true } = {}) {
     if (!privacyPanel || privacyPanel.hidden) return;
     privacyPanel.hidden = true;
