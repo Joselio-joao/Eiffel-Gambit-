@@ -2,44 +2,49 @@
 
 Website institucional do clube de xadrez do Liceu n.º 1002 Eiffel do Dande.
 
-## Identidade
-- Verde-petróleo, preto e branco, seguindo os materiais visuais do clube.
-- Símbolo vetorial com o sinal de exclamação, cavalo de xadrez e Torre Eiffel.
-- Tipografia editorial, contraste forte e espaçamento consistente.
+## Arquitectura do site
 
-## Conteúdo
-- Apresentação e valores do clube.
-- Percurso e evolução institucional.
-- Projetos e iniciativas propostos.
-- Conquistas documentadas (a publicar após validação).
-- Metas e visão de desenvolvimento.
-- Formação e avisos em secções próprias da navegação.
-- Contactos e localização publicados nos materiais do clube.
+O conteúdo está separado em páginas HTML próprias, ligadas por uma navegação lateral comum:
+
+- `index.html` — página inicial e visão geral.
+- `clube.html` — identidade, missão e valores.
+- `evolucao.html` — percurso e marcos do clube.
+- `projetos.html` — iniciativas, actividades e propostas. A formação de xadrez estratégico é apresentada aqui como um projecto, sem página autónoma.
+- `conquistas.html` — resultados e reconhecimentos confirmados.
+- `metas.html` — objectivos e visão de desenvolvimento.
+- `avisos.html` — comunicados oficiais.
+- `contacto.html` — contactos e localização.
+
+## Identidade e interface
+
+- Verde-petróleo, preto e branco, seguindo os materiais visuais do clube.
+- Símbolo vetorial original com sinal de exclamação, cavalo de xadrez e Torre Eiffel.
+- Tipografia editorial com Bodoni Moda nos títulos e DM Sans nos textos funcionais.
+- Folha de estilos única e sistema comum de espaçamento e botões.
+- Navegação lateral acessível, responsiva e consistente entre páginas.
+
+## Conteúdo e integridade
+
+O conteúdo editorial é mantido em `data/clube.json`, separado da interface.
+Projectos, marcos, metas e avisos têm estados explícitos.
+Conquistas só podem ser publicadas com data, categoria e fonte HTTPS verificável.
+Propostas de actualização entram por Issues e passam por revisão; não são publicadas automaticamente.
+O HTML mantém conteúdo inicial de fallback se o ficheiro de dados não carregar.
 
 ## Funcionalidades
-- Navegação lateral, acessível por botão, com suporte a teclado e foco.
+
 - Layout responsivo para telemóveis e computadores.
+- Navegação lateral com teclado, foco contido, Escape e bloqueio de scroll.
 - Aviso de privacidade e preferência local, sem cookies de publicidade ou rastreamento.
 - Ligações telefónicas directas.
 - Respeito pela preferência de movimento reduzido.
 
-## Integridade da informação
-O site distingue factos publicados, metas e propostas. Não apresenta torneios, prémios, classificações, parcerias ou resultados como realizados sem confirmação oficial. As iniciativas na secção Projetos são propostas de desenvolvimento.
-
 ## Execução
+
 Site estático em HTML, CSS e JavaScript. Pode ser servido por qualquer servidor HTTP ou publicado com GitHub Pages.
 
-
-## Conteúdo e manutenção
-- O conteúdo editorial é mantido em `data/clube.json`, separado da interface.
-- Projectos, marcos, metas e avisos têm estados explícitos.
-- Conquistas só podem ser publicadas com data, categoria e fonte HTTPS verificável.
-- Propostas de actualização entram por Issues e passam por revisão; não são publicadas automaticamente.
-- O HTML mantém conteúdo de fallback se o ficheiro de dados não carregar.
-
 ## Qualidade e segurança
-- GitHub Actions valida JavaScript, ficheiros locais, âncoras, estrutura dos dados e regras de acessibilidade.
-- Os testes verificam IDs, estados editoriais, fontes das conquistas e navegação.
-- O conteúdo externo é inserido com `textContent` e APIs DOM, sem injectar HTML.
-- Não há tokens GitHub, contas fictícias, sincronização simulada ou serviços de análise.
-- A navegação lateral suporta teclado, foco contido, Escape e bloqueio de scroll em dispositivos móveis.
+
+GitHub Actions valida todas as páginas, navegação, âncoras internas e externas, estrutura dos dados, acessibilidade e ficheiros locais.
+O conteúdo externo é inserido com `textContent` e APIs DOM, sem injectar HTML.
+Não há tokens GitHub, contas fictícias, sincronização simulada ou serviços de análise.
