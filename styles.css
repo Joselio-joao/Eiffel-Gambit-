@@ -165,3 +165,6 @@ button,a{-webkit-tap-highlight-color:transparent}
   html{scroll-behavior:auto}
   *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
+
+.achievement-submit{display:inline-flex;margin-top:30px;padding:12px 0;border-bottom:1px solid #a9c5b9;color:#e0e9e4;font-size:11px;font-weight:700;letter-spacing:.04em}
+.achievement-submit:hover{color:#a9c5b9}
