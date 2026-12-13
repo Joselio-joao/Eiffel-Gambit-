@@ -163,6 +163,7 @@
     const fragment = document.createDocumentFragment();
     items.forEach((item, index) => {
       const article = element("article");
+      if (item.id) article.id = item.id;
       article.append(element("span", "project-number", String(index + 1).padStart(2, "0")));
       const body = element("div");
       body.append(element("h3", "", item.title), element("p", "", item.description));
