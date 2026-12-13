@@ -18,7 +18,7 @@
   document.addEventListener("keydown", event => {
     if (event.key === "Escape") {
       closeMenu();
-      $("#privacy-panel")?.setAttribute("hidden", "");
+      if (privacyPanel) privacyPanel.hidden = true;
     }
   });
   window.addEventListener("resize", () => {
