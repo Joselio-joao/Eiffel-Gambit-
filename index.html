@@ -21,11 +21,12 @@
     <button class="menu-toggle" type="button" aria-label="Abrir navegação" aria-expanded="false" aria-controls="site-nav">
       <span></span><span></span>
     </button>
-    <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+    <nav class="site-nav" id="site-nav" aria-label="Navegação principal" aria-hidden="true"><button class="nav-close" type="button" aria-label="Fechar navegação">×</button><p class="nav-caption">Eiffel’s Gambit · Navegação</p>
       <a href="#inicio">Início</a><a href="#clube">O clube</a><a href="#formacao">Formação</a><a href="#comunicados">Comunicados</a><a href="#contacto">Contacto</a>
       <a class="nav-cta" href="#formacao">Participar <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
+  <button class="nav-backdrop" type="button" aria-label="Fechar navegação" tabindex="-1" hidden></button>
 
   <main id="conteudo">
     <section class="hero" id="inicio">
