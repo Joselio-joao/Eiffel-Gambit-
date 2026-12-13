@@ -28,3 +28,18 @@ O site distingue factos publicados, metas e propostas. Não apresenta torneios, 
 
 ## Execução
 Site estático em HTML, CSS e JavaScript. Pode ser servido por qualquer servidor HTTP ou publicado com GitHub Pages.
+
+
+## Conteúdo e manutenção
+- O conteúdo editorial é mantido em `data/clube.json`, separado da interface.
+- Projectos, marcos, metas e avisos têm estados explícitos.
+- Conquistas só podem ser publicadas com data, categoria e fonte HTTPS verificável.
+- Propostas de actualização entram por Issues e passam por revisão; não são publicadas automaticamente.
+- O HTML mantém conteúdo de fallback se o ficheiro de dados não carregar.
+
+## Qualidade e segurança
+- GitHub Actions valida JavaScript, ficheiros locais, âncoras, estrutura dos dados e regras de acessibilidade.
+- Os testes verificam IDs, estados editoriais, fontes das conquistas e navegação.
+- O conteúdo externo é inserido com `textContent` e APIs DOM, sem injectar HTML.
+- Não há tokens GitHub, contas fictícias, sincronização simulada ou serviços de análise.
+- A navegação lateral suporta teclado, foco contido, Escape e bloqueio de scroll em dispositivos móveis.
