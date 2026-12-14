@@ -121,3 +121,42 @@ main{width:100%;max-width:none;margin:0;padding:0}
  .project-active-image img{max-height:560px}
  .project-dates{grid-template-columns:1fr;gap:12px}
 }
+
+
+/* Correcção de contraste e apresentação das imagens originais. */
+.project-grid article.project-active{
+  background:#07100E;
+  border:1px solid rgba(255,255,255,.22);
+  color:#F7F8F5;
+}
+.project-active-copy h3,
+.project-active-copy p,
+.project-dates strong,
+.project-dates small,
+.project-number{color:#F7F8F5}
+.project-dates div{border-color:rgba(255,255,255,.28)}
+.project-dates small{opacity:.78}
+.project-active-image{background:#F5F6F3;min-width:0}
+.project-active-image img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:620px;
+  object-fit:contain;
+  object-position:center;
+}
+.project-active-copy .button-outline{color:#FFFFFF;border-color:#78948D}
+.memories-feature{background:#070A09}
+.memories-feature img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:none;
+  object-fit:contain;
+}
+.footer-brand strong,.footer-brand span,.footer-contact p,
+.footer-contact a,.footer-label,.footer-bottom{color:#F4F6F2}
+@media(max-width:700px){
+  .project-active-image img{max-height:none}
+  .memories-feature img{max-height:none}
+}
