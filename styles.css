@@ -114,6 +114,10 @@ main{width:100%;max-width:none;margin:0;padding:0}
 .project-dates small{display:block;margin-bottom:7px;color:#52736b;font-size:9px;font-weight:700;letter-spacing:.1em}
 .project-dates strong{color:#111513;font-size:12px;line-height:1.5}
 @media(max-width:700px){
+ .memories-gallery{grid-template-columns:1fr}
+ .memories-gallery .memories-feature img{height:auto;max-height:520px}
+ .memories-gallery .memories-document img{aspect-ratio:4/5}
+ .memories-gallery .memories-illustration img{aspect-ratio:4/5;object-position:center 38%}
  .home-feature{grid-template-columns:1fr;gap:22px}
  .home-feature-art.home-feature-photo{aspect-ratio:4/5;max-height:620px;border-radius:22px}
  .memories-section{margin-top:40px;padding-top:36px}
