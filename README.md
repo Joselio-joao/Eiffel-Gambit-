@@ -2,6 +2,12 @@
 
 Website institucional do clube de xadrez do Liceu n.º 1002 Eiffel do Dande.
 
+## Elegibilidade e contactos
+
+- O clube destina-se exclusivamente aos estudantes do Liceu Eiffel do Dande.
+- O único número telefónico oficial publicado é **+244 958 122 510**; dúvidas e propostas devem ser encaminhadas para este contacto.
+- Comunidade oficial no WhatsApp: https://chat.whatsapp.com/D4eD8jRgpBu5eTJE7klrcd?s=cl\&p=i\&iam=2
+
 ## Arquitectura do site
 
 O conteúdo está separado em páginas HTML próprias, ligadas por uma navegação superior comum e menu lateral complementar:
