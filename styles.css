@@ -63,3 +63,7 @@ main{width:100%;max-width:none;margin:0;padding:0}
 .hero h1,.training-copy h2,.join-wrap h2{color:#070A09}
 .section-heading h1,.section-heading h2,.home-feature-copy h2,.notice h3,.values-grid h3,.project-grid h3,.goals-grid h3{color:#070A09}
 .footer-brand img{width:76px;height:76px;object-fit:contain}
+
+/* Contactos oficiais, elegibilidade escolar e refinamento do cabeçalho/rodapé. */
+.brand img{width:62px;height:62px;object-fit:contain;background:#070A09;border-radius:50%;padding:3px;filter:none}.footer-brand img{width:78px;height:78px;object-fit:contain;background:#070A09;border-radius:50%;padding:3px}.join-section{padding-bottom:44px}.contact-grid article{min-width:0}.contact-grid .button{margin-top:4px}.contact-grid .action-link{font-size:15px}.footer-contact{gap:11px}
+@media(max-width:700px){.brand img{width:54px;height:54px}.footer-brand img{width:62px;height:62px}.join-section{padding:46px 0 34px}.join-wrap{gap:16px}.join-wrap h2{margin:12px 0 0}.footer-main{padding-bottom:24px}}
