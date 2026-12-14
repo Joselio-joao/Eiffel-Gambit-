@@ -17,7 +17,7 @@ O conteúdo está separado em páginas HTML próprias, ligadas por uma navegaç�
 
 ## Identidade e interface
 
-- Verde-petróleo, preto e branco, seguindo os materiais visuais do clube.
+- Preto profundo, branco e verde-petróleo, conforme o logótipo oficial fornecido.
 - Símbolo vetorial original com sinal de exclamação, cavalo de xadrez e Torre Eiffel.
 - Tipografia editorial com Bodoni Moda nos títulos e DM Sans nos textos funcionais.
 - Folha de estilos única e sistema comum de espaçamento e botões.
