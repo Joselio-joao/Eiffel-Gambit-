@@ -54,7 +54,7 @@ test("todas as páginas partilham navegação e identidade", () => {
   for (const path of pages) {
     const html = htmlPages[path];
     assert.match(html, /id="site-nav"/);
-    assert.match(html, /assets\/eiffels-gambit-symbol\\.webp/);
+    assert.match(html, /assets\/eiffels-gambit-symbol\.webp/);
     assert.match(html, /styles\.css/);
     assert.match(html, /script\.js/);
     assert.match(html, /aria-label="Navegação principal"/);
