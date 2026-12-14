@@ -38,10 +38,10 @@ validateItems("notices",["category","title","description","status"],["published"
 if (!content.projects.some((p)=>p.id==="formacao-xadrez-estrategico")) fail("A formação deve constar como projecto.");
 if (pages.some((p)=>/formacao/i.test(p))) fail("A formação não pode ter página própria.");
 for (const [path,html] of htmlPages) {
-  const h1Count = [...html.matchAll(/<h1\\b/gi)].length;
+  const h1Count = [...html.matchAll(/<h1(?:\\s|>)/gi)].length;
   if (h1Count !== 1) fail(path+": deve existir exactamente um título principal h1 (encontrados "+h1Count+").");
-  if (!/<html\\b[^>]*\\blang="pt-AO"/i.test(html)) fail(path+": idioma pt-AO em falta.");
-  if (!/<title>[^<]+<\\/title>/i.test(html)) fail(path+": título do documento em falta.");
+  if (!html.includes('<html lang="pt-AO"')) fail(path+": idioma pt-AO em falta.");
+  if (!html.includes("<title>") || !html.includes("</title>")) fail(path+": título do documento em falta.");
   const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
   if (new Set(ids).size !== ids.length) fail(path+": IDs HTML duplicados.");
   const idSet = new Set(ids);
