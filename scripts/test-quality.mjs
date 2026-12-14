@@ -89,3 +89,11 @@ test("conteúdo dinâmico usa APIs DOM seguras", () => {
   assert.doesNotMatch(js, /innerHTML|outerHTML|document\.write\(|eval\(/);
   assert.match(js, /textContent/); assert.match(js, /createElement/);
 });
+
+test("identidade oficial utiliza preto, branco e verde-petróleo", () => {
+  assert.match(css, /--forest:#00675D/);
+  assert.match(css, /--forest-deep:#070A09/);
+  assert.match(css, /--white:#FFFFFF/);
+  assert.match(css, /--logo-serif:'Playfair Display'/);
+  for (const path of pages) assert.match(htmlPages[path], /assets\/eiffels-gambit-symbol\.webp/);
+});
