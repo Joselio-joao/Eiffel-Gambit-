@@ -69,7 +69,8 @@ test("ligações internas apontam para páginas e âncoras existentes", () => {
         if (href.startsWith("#")) assert.ok(ids.has(href.slice(1)), path+" "+href);
         continue;
       }
-      const [targetPath, fragment] = href.split("#");
+      const [localTarget, fragment] = href.split("#");
+      const targetPath = localTarget.split("?")[0];
       if (!targetPath) continue;
       assert.ok(pages.includes(targetPath) || targetPath === "styles.css" || targetPath === "script.js" || targetPath.startsWith("assets/") || targetPath.startsWith("data/"), path+" "+href);
       if (fragment && pages.includes(targetPath)) {
