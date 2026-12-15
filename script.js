@@ -1,6 +1,16 @@
 (() => {
   "use strict";
   const $ = (selector, root = document) => root.querySelector(selector);
+
+  // Evita caixas vazias e o ícone de imagem quebrada quando um ficheiro não existe.
+  document.querySelectorAll("img").forEach((img) => {
+    img.addEventListener("error", () => {
+      img.hidden = true;
+      img.closest(".achievement-feature")?.classList.add("without-image");
+      img.closest(".memories-feature")?.classList.add("without-image");
+      img.closest(".project-active-image")?.classList.add("without-image");
+    }, { once: true });
+  });
   const menuButton = $(".menu-toggle");
   const navigation = $("#site-nav");
   const backdrop = $(".nav-backdrop");
