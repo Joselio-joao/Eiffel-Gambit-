@@ -166,3 +166,9 @@ main{width:100%;max-width:none;margin:0;padding:0}
   .project-active-image img{max-height:none}
   .memories-feature img{max-height:none}
 }
+
+/* Correcção definitiva: não apresentar qualquer barra de navegação inferior. */
+.mobile-dock,.bottom-nav,.bottom-navigation,.mobile-navigation,[class*="bottom-dock"],[class*="mobile-dock"]{display:none!important;visibility:hidden!important;pointer-events:none!important}
+/* Imagens indisponíveis não devem deixar molduras vazias nem ícones de ficheiro quebrado. */
+.achievement-feature.without-image{grid-template-columns:minmax(0,1fr)}
+.achievement-feature.without-image>img{display:none!important}
