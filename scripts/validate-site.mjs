@@ -53,7 +53,8 @@ for (const [path,html] of htmlPages) {
       if (href.startsWith("#") && !idSet.has(href.slice(1))) fail(path+": âncora sem destino "+href);
       continue;
     }
-    const [target,fragment] = href.split("#");
+    const [localTarget,fragment] = href.split("#");
+    const target = localTarget.split("?")[0];
     if (!target || target.endsWith("/")) continue;
     try { await access(resolve(root,target)); } catch { fail(path+": ficheiro local inexistente "+href); continue; }
     if (fragment && pages.includes(target)) {
