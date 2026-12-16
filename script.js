@@ -187,14 +187,13 @@
       const response = await fetch(new URL("data/clube.json", document.baseURI), { cache: "no-cache", headers: { Accept: "application/json" } });
       if (!response.ok) throw new Error("HTTP " + response.status);
       const data = await response.json();
-      const keys = ["projects", "milestones", "achievements", "goals", "notices"];
+      const keys = ["projects", "milestones", "achievements", "goals"];
       if (!data || data.schemaVersion !== 1 || keys.some((key) => !Array.isArray(data[key]))) throw new Error("Estrutura de conteúdo inválida.");
       const required = {
         projects: ["title", "description", "status"],
         milestones: ["dateLabel", "title", "description", "state"],
         achievements: ["date", "title", "description", "category", "source"],
         goals: ["title", "description"],
-        notices: ["category", "title", "description", "status"]
       };
       for (const key of keys) {
         const seen = new Set();
@@ -213,7 +212,6 @@
       renderMilestones(data.milestones);
       renderGoals(data.goals);
       renderAchievements(data.achievements);
-      renderNotices(data.notices);
     } catch (error) {
       console.error("Não foi possível carregar os dados do clube. O HTML de reserva foi mantido.", error);
     }
