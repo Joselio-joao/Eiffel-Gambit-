@@ -144,19 +144,6 @@
     });
     target.replaceChildren(fragment);
   }
-  function renderNotices(items) {
-    const target = $(".notice-list");
-    if (!target || !Array.isArray(items)) return;
-    const fragment = document.createDocumentFragment();
-    items.filter((item) => item.status === "published").forEach((item, index) => {
-      const article = element("article", "notice");
-      article.append(element("span", "notice-number", String(index + 1).padStart(2, "0")));
-      const body = element("div");
-      body.append(element("small", "", item.category), element("h3", "", item.title), element("p", "", item.description));
-      article.append(body); fragment.append(article);
-    });
-    target.replaceChildren(fragment);
-  }
   function renderAchievements(items) {
     const target = $("#achievement-records");
     const emptyState = $(".achievement-note");
