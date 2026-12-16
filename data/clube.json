@@ -100,28 +100,5 @@
       "title": "Expandir o impacto",
       "description": "Levar o xadrez a mais estudantes e iniciativas da comunidade."
     }
-  ],
-  "notices": [
-    {
-      "id": "sem-actividade",
-      "category": "ACTIVIDADES",
-      "title": "Segunda-feira — sem actividade",
-      "description": "Não haverá treino nesta segunda-feira. O clube não realiza treinos na véspera de Batismo.",
-      "status": "published"
-    },
-    {
-      "id": "reuniao-pos-batismo",
-      "category": "REUNIÃO · MEMBROS",
-      "title": "Reunião geral pós-Batismo",
-      "description": "Reunião para renovação de membros antigos e adesão de novos membros. Quem pretende continuar no clube deverá estar presente.",
-      "status": "published"
-    },
-    {
-      "id": "avaliacoes",
-      "category": "AVALIAÇÃO · MEMBROS",
-      "title": "Castings para remoção",
-      "description": "As avaliações relativas à remoção de membros com baixo rendimento serão realizadas na semana após o Batismo, depois da reunião de renovação.",
-      "status": "published"
-    }
   ]
 }
