@@ -827,3 +827,100 @@ body{background:var(--paper)!important;color:var(--ink)!important}
 @media(prefers-reduced-transparency:reduce){
  .site-header,.site-nav{background:#F7F8F5!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 }
+
+
+/* Refinamento cromático: versão calma, pouco saturada e editorial */
+:root{
+ --forest:#52665D!important;
+ --forest-deep:#252D29!important;
+ --forest-soft:#E5E9E4!important;
+ --sage:#84948A!important;
+ --sage-pale:#F0F2EE!important;
+ --paper:#F7F7F3!important;
+ --white:#FFFFFF!important;
+ --ink:#252C28!important;
+ --muted:#747D76!important;
+ --line:#E2E5DF!important;
+ --terracotta:#A99D86!important;
+ --accent:#7E8D82!important;
+}
+html,body{background:#F7F7F3!important;color:#252C28!important}
+.site-header{
+ background:rgba(250,250,247,.88)!important;
+ border-color:rgba(255,255,255,.92)!important;
+ box-shadow:0 5px 20px rgba(37,45,40,.045),inset 0 1px 0 #fff!important;
+ -webkit-backdrop-filter:blur(22px) saturate(112%)!important;
+ backdrop-filter:blur(22px) saturate(112%)!important;
+}
+.brand-copy small,.top-nav a:hover,.top-nav a[aria-current=page],
+.site-nav>a:hover,.site-nav>a[aria-current=page],
+.nav-caption,.drawer-label,.text-link,.action-link{color:#65766B!important}
+.menu-toggle{border-color:#DDE2DC!important;background:rgba(255,255,255,.72)!important}
+.menu-toggle span{background:#65766B!important}
+.site-nav{
+ background:rgba(249,250,247,.97)!important;
+ -webkit-backdrop-filter:blur(22px) saturate(112%)!important;
+ backdrop-filter:blur(22px) saturate(112%)!important;
+}
+.site-nav>a[aria-current=page]{background:#EEF1EC!important;box-shadow:inset 2px 0 #87958A!important}
+.nav-backdrop{background:rgba(31,39,34,.25)!important}
+.hero{background:linear-gradient(135deg,#F7F7F3 0%,#F0F1EC 100%)!important}
+.hero:before{background:radial-gradient(circle,#E9ECE5 0%,rgba(233,236,229,0) 72%)!important}
+.hero .eyebrow,.eyebrow.dark-eyebrow{color:#7C8B80!important}
+.hero h1,.section-heading h1,.section-heading h2,h1,h2,h3{color:#252D29!important}
+.hero h1 em,.section-heading h1 em,.section-heading h2 em,h1 em,h2 em{color:#78877C!important}
+.hero-intro,.section-summary{color:#727B74!important}
+.hero-dashboard{
+ background:rgba(255,255,252,.88)!important;border-color:#E6E8E1!important;
+ box-shadow:0 12px 34px rgba(40,48,42,.055),inset 0 1px 0 #fff!important;
+}
+.dashboard-feature{
+ background:linear-gradient(145deg,#64776C,#4F6258)!important;
+ box-shadow:none!important;
+}
+.dashboard-feature:after{background:rgba(255,255,255,.035)!important}
+.dashboard-feature-copy strong em{color:#DCE2D9!important}
+.dashboard-emblem{background:#F0F1EC!important}
+.plan-row{border-color:#ECEDE8!important;color:#505B53!important}
+.plan-state{color:#748579!important}
+.plan-index{color:#9AA39A!important}
+.values-grid article,.project-grid article,.goals-grid article,
+.values-grid article:hover,.project-grid article:hover,.goals-grid article:hover{
+ border-color:#E5E7E1!important;background:#FBFBF8!important;
+ box-shadow:0 3px 12px rgba(35,43,37,.025)!important;
+}
+.values-grid article:hover,.project-grid article:hover,.goals-grid article:hover{
+ transform:translateY(-1px)!important;border-color:#D5DCD3!important;
+}
+.values-grid h3,.project-grid h3,.goals-grid h3{color:#39473F!important}
+.values-grid p,.project-grid p,.goals-grid p{color:#737D75!important}
+.button-dark{
+ background:#68796E!important;color:#fff!important;
+ box-shadow:none!important;border:1px solid #68796E!important;
+}
+.button-dark:hover{background:#596B60!important;box-shadow:none!important}
+.button-outline{
+ border-color:#D2DAD1!important;color:#65766B!important;background:#FBFBF8!important;
+}
+.button-outline:hover{background:#EFF2EC!important}
+.evolution-section,.achievements-section{
+ background:#252D29!important;
+}
+.evolution-section .section-heading h1,.achievements-section .section-heading h1{color:#F2F3EE!important}
+.evolution-section .section-heading h1 em,.achievements-section .section-heading h1 em{color:#B9C2B8!important}
+.evolution-section .section-summary,.achievements-section .section-summary{color:#C5CBC3!important}
+.timeline article,.achievement-record{
+ border-color:rgba(229,233,225,.13)!important;background:rgba(255,255,255,.035)!important;
+}
+.timeline-year,.timeline small,.project-grid small{color:#B9C3B9!important}
+.timeline h3,.achievement-record h3{color:#F0F2ED!important}
+.timeline p,.achievement-record p{color:#C6CDC5!important}
+.site-footer{background:#252D29!important;color:#F0F2ED!important}
+.footer-brand strong{color:#F0F2ED!important}
+.footer-brand span,.footer-label{color:#B9C3B9!important}
+.footer-contact p,.footer-bottom{color:#C6CDC5!important}
+.site-footer .action-link{color:#E3E8E1!important}
+.footer-bottom{border-color:rgba(238,241,234,.12)!important}
+@media(prefers-reduced-transparency:reduce){
+ .site-header,.site-nav{background:#F7F7F3!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+}
