@@ -420,3 +420,9 @@ body{font-family:var(--sans);-webkit-font-smoothing:antialiased}
  .project-dates{grid-template-columns:1fr 1fr;gap:14px}
  .values-grid,.goals-grid,.project-grid{row-gap:22px}
 }
+
+/* O certificado é um documento vertical fotografado no ecrã: enquadrar apenas a folha. */
+.memories-certificate img{
+ display:block;width:100%;height:auto;aspect-ratio:1.42;object-fit:cover;
+ object-position:center;background:#F2F4F1;border-radius:8px;
+}
