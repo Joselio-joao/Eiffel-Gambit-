@@ -324,3 +324,23 @@ body{font-family:var(--sans);-webkit-font-smoothing:antialiased}
   .achievement-types{grid-template-columns:1fr 1fr}
   .join-section{padding:42px 0 34px}
 }
+
+.achievement-results{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:26px;align-items:center;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.achievement-results-heading .eyebrow{color:#08766B}
+.achievement-results-heading h2{margin:8px 0;color:#14201C;font:600 25px/1.2 var(--serif)}
+.achievement-results-heading>p:last-child{margin:0;color:#68736E;font-size:12px;line-height:1.7}
+.achievement-result-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.achievement-result-list article{display:flex;flex-direction:column;gap:8px;padding-left:16px;border-left:2px solid #B9C8C2}
+.achievement-result-list span{color:#08766B;font-size:10px;font-weight:750;letter-spacing:.12em}
+.achievement-result-list strong{color:#14201C;font:600 21px/1.25 var(--serif)}
+.project-group-heading{margin:26px 0 14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.project-group-heading .eyebrow{color:#08766B}
+.project-group-heading h2{margin:7px 0;color:#14201C;font:600 24px/1.25 var(--serif)}
+.project-group-heading>p:last-child{margin:0;color:#68736E;font-size:13px;line-height:1.7}
+@media(max-width:760px){
+ .achievement-results{grid-template-columns:1fr;gap:16px;padding:18px 0}
+ .achievement-result-list{gap:12px}
+ .achievement-result-list article{padding-left:12px}
+ .achievement-result-list strong{font-size:18px}
+ .project-group-heading{margin-top:22px}
+}
