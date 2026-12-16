@@ -344,3 +344,79 @@ body{font-family:var(--sans);-webkit-font-smoothing:antialiased}
  .achievement-result-list strong{font-size:18px}
  .project-group-heading{margin-top:22px}
 }
+
+
+/* Ritmo editorial: as linhas separam assuntos, não cada bloco de texto. */
+:root{
+ --page:1240px;
+ --section:clamp(68px,8vw,112px);
+ --line:#E5EAE7;
+}
+.section-wrap{width:min(100%,var(--page));padding-left:clamp(22px,4vw,56px);padding-right:clamp(22px,4vw,56px)}
+.section-heading{margin-bottom:clamp(38px,5vw,64px);gap:clamp(30px,6vw,84px)}
+.section-heading h1,.section-heading h2{max-width:760px}
+.section-summary{max-width:560px;line-height:1.9}
+.club-section,.projects-section,.goals-section,.notices-section{padding-top:var(--section);padding-bottom:var(--section)}
+.evolution-section,.achievements-section{padding-top:var(--section);padding-bottom:var(--section)}
+/* Remover separadores prematuros entre itens do mesmo assunto. */
+.values-grid,.goals-grid,.project-grid{column-gap:clamp(28px,4vw,56px);row-gap:clamp(28px,4vw,48px)}
+.values-grid article,.goals-grid article,.project-grid article:not(.project-active){
+ border:0!important;border-top:0!important;padding:8px 0 0!important;
+ background:transparent!important;box-shadow:none!important;border-radius:0!important;
+}
+.values-grid article:hover,.goals-grid article:hover,.project-grid article:hover{transform:none!important}
+.values-grid article>span,.goals-grid article>b,.project-number{display:none!important}
+.values-grid h3,.goals-grid h3,.project-grid article h3{margin-top:0}
+.values-grid p,.goals-grid p,.project-grid article p{max-width:58ch;line-height:1.85}
+.timeline{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,52px);border:0}
+.timeline article{padding:0!important;border:0!important;background:transparent!important}
+.timeline-year{display:block;margin-bottom:14px}
+.timeline h3{max-width:26ch}
+.timeline p{max-width:58ch;line-height:1.85}
+.memories-section{margin-top:clamp(64px,8vw,104px);padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+.memories-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,32px);align-items:start}
+.memories-feature{border:0!important;border-radius:10px!important;background:#F2F4F1!important}
+.memories-gallery .memories-feature img{width:100%;height:auto;max-height:none;object-fit:contain;background:#F2F4F1}
+.memories-feature figcaption{padding:14px 0;color:#68736E}
+.memory-facts{gap:clamp(26px,4vw,48px);margin-top:clamp(36px,5vw,56px)}
+.memory-facts article{border-top:0!important;padding:0!important}
+.achievement-feature{gap:clamp(30px,6vw,84px);margin:clamp(42px,6vw,72px) 0}
+.achievement-feature>img{width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;background:#F2F4F1;border-radius:10px}
+.achievement-feature-copy p{max-width:56ch;line-height:1.9}
+.achievement-results{margin-top:clamp(48px,6vw,72px);padding:clamp(28px,4vw,44px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.achievement-note,.achievement-types,.achievement-submit{display:none!important}
+.project-grid article.project-active{padding:0 0 clamp(32px,5vw,56px)!important;border:0!important;border-bottom:1px solid var(--line)!important;background:transparent!important;color:var(--ink)!important}
+.project-active-copy h3,.project-active-copy p,.project-dates strong,.project-dates small,.project-number{color:var(--ink)!important}
+.project-active-image{border-radius:10px;background:#F2F4F1}
+.project-active-image img{height:auto;max-height:none;object-fit:contain}
+.project-active-copy{max-width:620px}
+.project-dates{gap:24px;margin:28px 0}
+.project-dates div{padding-top:14px;border-top:1px solid var(--line)}
+.project-dates small{color:#08766B!important}
+.project-active-copy .button-outline{color:#075F56!important;border-color:#B9C8C2}
+.project-status{padding:0;background:transparent;color:#08766B;font-size:10px}
+.project-grid article:not(.project-active){border-bottom:1px solid var(--line)!important;padding:20px 0 24px!important}
+.project-grid article:not(.project-active) p{margin-bottom:0}
+.notice{padding:28px 0;border-bottom:1px solid var(--line)}
+.notice:last-child{border-bottom:0}
+.notice-number{display:none}
+.join-section{display:none!important}
+.home-feature{display:none!important}
+.announcement{display:none!important}
+.section-index{display:none!important}
+.site-footer{margin-top:0}
+@media(max-width:760px){
+ .section-wrap{padding-left:22px;padding-right:22px}
+ .section-heading{margin-bottom:34px;gap:14px}
+ .section-summary{max-width:unset}
+ .timeline{grid-template-columns:1fr;gap:28px}
+ .memories-gallery{grid-template-columns:1fr;gap:26px}
+ .memories-section{margin-top:58px;padding-top:30px}
+ .memory-facts{grid-template-columns:1fr;gap:24px}
+ .achievement-feature{grid-template-columns:1fr;gap:22px;margin:28px 0}
+ .achievement-results{grid-template-columns:1fr;gap:18px}
+ .project-grid article.project-active{grid-template-columns:1fr;gap:20px}
+ .project-active-copy{max-width:none}
+ .project-dates{grid-template-columns:1fr 1fr;gap:14px}
+ .values-grid,.goals-grid,.project-grid{row-gap:22px}
+}
