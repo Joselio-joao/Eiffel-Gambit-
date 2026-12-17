@@ -1205,3 +1205,33 @@ html,body{background:#fff!important;color:#17211D!important}
  .projects-section .section-heading{gap:12px!important}
  .projects-section .section-summary{font-size:12px!important}
 }
+
+/* PROJECTOS — layout editorial do Estuda+ / 75 Idiomas */
+.projects-section{--p-ink:#1F2F49;--p-muted:#718097;--p-line:#E7EBF0;--p-soft:#F5F7FA;--p-blue:#2B4165;--p-gold:#B69A62;width:100%!important;max-width:1120px!important;margin:0 auto!important;padding:38px clamp(25px,5vw,68px) 90px!important;background:#fff!important;color:var(--p-ink)!important}
+.projects-heading{max-width:760px;margin:4px 0 38px;padding:10px 0 25px;border-bottom:1px solid var(--p-line)}
+.projects-heading .eyebrow{margin:0 0 13px;color:#8794A7!important;font-size:9px;font-weight:800;letter-spacing:1.6px}
+.projects-heading h1{margin:0;color:var(--p-ink)!important;font-family:inherit;font-size:clamp(34px,4.5vw,48px)!important;font-weight:800;line-height:1.12;letter-spacing:-1.8px}
+.projects-heading .projects-lead{margin:10px 0 0;color:var(--p-muted);font-size:13px;line-height:1.65}
+.project-section-title{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 14px;padding:0 0 12px;border-bottom:1px solid var(--p-line)}
+.project-section-title h2{margin:0;color:var(--p-ink)!important;font-size:17px!important;font-weight:750;letter-spacing:-.35px}
+.project-status{display:inline-flex;align-items:center;min-height:25px;padding:4px 9px;border:1px solid #E7EBF0;border-radius:5px;background:#F5F7FA;color:#526984;font-size:9px;font-weight:750;letter-spacing:.35px;text-transform:uppercase}
+.project-current{margin:0 0 42px}
+.project-current-layout{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(260px,.96fr);align-items:center;gap:clamp(24px,4vw,42px)}
+.project-poster{min-width:0;margin:0;padding:0;background:#F5F7FA;border:1px solid var(--p-line);border-radius:5px;overflow:hidden}
+.project-poster img{display:block;width:100%;height:auto;max-height:540px;object-fit:contain;object-position:center}
+.project-current-info{min-width:0;padding:6px 0}
+.project-current-info h2{margin:0 0 9px;color:var(--p-ink)!important;font-size:clamp(22px,2.8vw,30px)!important;line-height:1.2;letter-spacing:-.9px;font-weight:800}
+.project-current-info>p{max-width:42ch;margin:0;color:#68778E;font-size:13px;line-height:1.7}
+.project-facts{display:grid;grid-template-columns:1fr 1fr;gap:15px 22px;margin:22px 0 20px;padding:15px 0;border-top:1px solid var(--p-line);border-bottom:1px solid var(--p-line)}
+.project-facts div{display:grid;gap:6px;min-width:0}
+.project-facts span{color:#8995A6;font-size:9px;font-weight:700;letter-spacing:.7px;text-transform:uppercase}
+.project-facts strong{color:#344966;font-size:11px;font-weight:700;line-height:1.5}
+.project-current-info .button.primary{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 17px;border:0;border-radius:6px;background:var(--p-blue)!important;color:#fff!important;box-shadow:none!important;font-size:11px;font-weight:750}
+.project-current-info .button.primary:hover{background:#223653!important}
+.project-proposals{margin-top:34px}
+.project-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:34px;border-top:1px solid var(--p-line)}
+.project-list article{display:grid;grid-template-columns:28px minmax(0,1fr) auto;align-items:center;gap:10px;min-width:0;min-height:62px;padding:13px 0;border:0;border-bottom:1px solid var(--p-line);background:#fff!important;box-shadow:none!important;border-radius:0!important}
+.project-list article>span{color:var(--p-gold);font-size:9px;font-weight:800;letter-spacing:.5px}
+.project-list article h3{min-width:0;margin:0;color:#344966!important;font-size:12px!important;font-weight:700;line-height:1.45}
+.project-list article small{color:#8995A6;font-size:9px;font-weight:600;white-space:nowrap}
+@media(max-width:760px){.projects-section{padding:25px 18px 70px!important}.projects-heading{margin:2px 0 28px;padding-bottom:20px}.projects-heading h1{font-size:36px!important;letter-spacing:-1.2px}.projects-heading .projects-lead{font-size:12px}.project-current{margin-bottom:34px}.project-current-layout{grid-template-columns:minmax(0,1fr);gap:17px}.project-poster{border-radius:4px}.project-poster img{max-height:none}.project-current-info{padding:0}.project-current-info h2{font-size:23px!important}.project-current-info>p{font-size:12px}.project-facts{gap:12px;margin:16px 0;padding:13px 0}.project-facts strong{font-size:10px}.project-list{grid-template-columns:minmax(0,1fr);column-gap:0}.project-list article{min-height:57px;padding:12px 0}.project-list article h3{font-size:12px!important}}
