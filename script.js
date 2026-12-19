@@ -206,4 +206,33 @@
   const year = $("#year");
   if (year) year.textContent = String(new Date().getFullYear());
   loadClubContent();
+
+  // Tema persistente, independente da navegação entre páginas.
+  const themeKey = "eiffels-gambit-theme-v1";
+  const themeButton = $("#theme-toggle");
+  function applyTheme(theme) {
+    const dark = theme === "dark";
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+    if (themeButton) {
+      themeButton.setAttribute("aria-pressed", String(dark));
+      $(".theme-toggle-label", themeButton).textContent = dark ? "Modo claro" : "Modo escuro";
+      $(".theme-toggle-state", themeButton).textContent = dark ? "Activado" : "Desactivado";
+    }
+    const metaTheme = $('meta[name="theme-color"]');
+    if (metaTheme) metaTheme.content = dark ? "#101412" : "#00675D";
+  }
+  let savedTheme = "light";
+  try { savedTheme = localStorage.getItem(themeKey) === "dark" ? "dark" : "light"; } catch (_) {}
+  applyTheme(savedTheme);
+  themeButton?.addEventListener("click", () => {
+    const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    applyTheme(next);
+    try { localStorage.setItem(themeKey, next); } catch (_) {}
+  });
+  $("#drawer-privacy-link")?.addEventListener("click", (event) => {
+    event.preventDefault();
+    focusBeforePrivacy = document.activeElement;
+    if (privacyPanel) { privacyPanel.hidden = false; privacyClose?.focus(); }
+    closeMenu();
+  });
 })();
