@@ -144,6 +144,25 @@
     });
     target.replaceChildren(fragment);
   }
+  function renderNotices(items) {
+    const target = $("#notice-list");
+    if (!target || !Array.isArray(items)) return;
+    const published = items.filter((item) => item && item.status === "published");
+    if (!published.length) {
+      target.replaceChildren(element("p", "notice-empty", "Não existem avisos publicados neste momento."));
+      return;
+    }
+    const fragment = document.createDocumentFragment();
+    published.forEach((item) => {
+      const article = element("article", "notice-item");
+      const meta = element("div", "notice-meta");
+      meta.append(element("span", "", item.category || "COMUNICADO"));
+      if (item.date) meta.append(element("time", "", item.date));
+      article.append(meta, element("h2", "", item.title), element("p", "", item.description));
+      fragment.append(article);
+    });
+    target.replaceChildren(fragment);
+  }
   function renderAchievements(items) {
     const target = $("#achievement-records");
     const emptyState = $(".achievement-note");
@@ -174,7 +193,7 @@
       const response = await fetch(new URL("data/clube.json", document.baseURI), { cache: "no-cache", headers: { Accept: "application/json" } });
       if (!response.ok) throw new Error("HTTP " + response.status);
       const data = await response.json();
-      const keys = ["projects", "milestones", "achievements", "goals"];
+      const keys = ["projects", "milestones", "achievements", "goals", "notices"];
       if (!data || data.schemaVersion !== 1 || keys.some((key) => !Array.isArray(data[key]))) throw new Error("Estrutura de conteúdo inválida.");
       const required = {
         projects: ["title", "description", "status"],
@@ -198,7 +217,7 @@
       renderProjects(data.projects);
       renderMilestones(data.milestones);
       renderGoals(data.goals);
-      renderAchievements(data.achievements);
+      renderAchievements(data.achievements);\n      renderNotices(data.notices);
     } catch (error) {
       console.error("Não foi possível carregar os dados do clube. O HTML de reserva foi mantido.", error);
     }
