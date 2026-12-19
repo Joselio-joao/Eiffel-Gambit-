@@ -7,17 +7,9 @@ const drawer=$('.mobile-nav');
 const shade=$('.mobile-shade');
 const privacy=$('#privacy');
 let privacyTrigger=null;
-const themeKey='eg-theme-v2';
 const cookieKey='eg-cookie-v2';
 
-function setTheme(theme){
- root.dataset.theme=theme;
- const button=$('.theme-button');
- if(button) button.setAttribute('aria-label',theme==='dark'?'Activar tema claro':'Activar tema escuro');
- try{localStorage.setItem(themeKey,theme)}catch(_){}
-}
-try{setTheme(localStorage.getItem(themeKey)==='dark'?'dark':'light')}catch(_){setTheme('light')}
-$('.theme-button')?.addEventListener('click',()=>setTheme(root.dataset.theme==='dark'?'light':'dark'));
+root.dataset.theme='dark';
 
 function openMenu(){
  if(!drawer||!shade)return;
