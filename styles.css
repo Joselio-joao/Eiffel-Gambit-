@@ -71,3 +71,24 @@
 /* Navegação lateral: abrir a partir da esquerda, alinhada com o botão do menu. */
 .mobile-nav{inset:0 auto 0 0;width:min(410px,90vw);border-left:0;border-right:1px solid var(--line);transform:translateX(-105%)}
 .mobile-nav.open{transform:translateX(0)}
+
+
+/* Galeria horizontal compacta para fotografias da mesma actividade. */
+.activity-gallery{margin:0 0 38px;min-width:0}
+.activity-gallery-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:16px}
+.activity-gallery-head .kicker{margin-bottom:7px}
+.activity-gallery-head h3{margin:0;font:700 clamp(19px,2.5vw,26px) var(--display);letter-spacing:-.04em}
+.gallery-controls{display:flex;gap:8px;flex:0 0 auto}
+.gallery-controls button{width:40px;height:40px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:24px;line-height:1;cursor:pointer}
+.gallery-controls button:disabled{opacity:.28;cursor:default}
+.activity-gallery-track{display:flex;gap:14px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--green-strong) transparent;padding:2px 2px 12px}
+.activity-gallery-track figure{flex:0 0 clamp(210px,34vw,340px);min-width:0;margin:0;scroll-snap-align:start}
+.activity-gallery-track img{width:100%;height:230px;object-fit:cover;object-position:center;background:var(--surface-2);border:1px solid var(--line)}
+.activity-gallery-track figcaption{margin-top:8px;color:var(--muted);font-size:10px}
+.activity-gallery-track:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+@media(max-width:560px){
+ .activity-gallery-head{align-items:center}
+ .activity-gallery-track figure{flex-basis:78vw}
+ .activity-gallery-track img{height:205px}
+ .gallery-controls button{width:36px;height:36px}
+}
