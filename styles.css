@@ -67,3 +67,7 @@
 .memory-grid figure:nth-child(2) img{object-fit:cover}
 @media(max-width:900px){.memory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.memory-grid img{height:280px}}
 @media(max-width:560px){.memory-grid{grid-template-columns:1fr}.memory-grid img{height:300px;max-height:300px;min-height:0;object-fit:cover}.memory-grid figcaption{min-height:0}}
+
+/* Navegação lateral: abrir a partir da esquerda, alinhada com o botão do menu. */
+.mobile-nav{inset:0 auto 0 0;width:min(410px,90vw);border-left:0;border-right:1px solid var(--line);transform:translateX(-105%)}
+.mobile-nav.open{transform:translateX(0)}
