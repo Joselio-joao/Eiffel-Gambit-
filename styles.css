@@ -92,3 +92,17 @@
  .activity-gallery-track img{height:205px}
  .gallery-controls button{width:36px;height:36px}
 }
+
+
+/* Fotografias do mesmo evento: miniaturas verticais compactas, estilo reels. */
+.activity-gallery-track{gap:10px;padding:2px 2px 8px;scrollbar-width:none}
+.activity-gallery-track::-webkit-scrollbar{display:none}
+.activity-gallery-track figure{flex:0 0 148px}
+.activity-gallery-track img{width:100%;height:190px;aspect-ratio:3/4;object-fit:cover;object-position:center;border:0;pointer-events:none;user-select:none;-webkit-user-drag:none}
+.activity-gallery-track figcaption{font-size:9px;line-height:1.4;margin-top:6px}
+.gallery-controls button{width:36px;height:36px;font-size:21px}
+@media(max-width:560px){
+ .activity-gallery-track figure{flex-basis:132px}
+ .activity-gallery-track img{height:174px}
+ .activity-gallery-track{gap:9px}
+}
