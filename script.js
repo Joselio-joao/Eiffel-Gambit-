@@ -46,7 +46,7 @@ function initActivityGalleries(){
   const prev=gallery.querySelector('[data-gallery-prev]');
   const next=gallery.querySelector('[data-gallery-next]');
   if(!track||!prev||!next)return;
-  const step=()=>Math.max(220,track.clientWidth*.78);
+  const step=()=>{const card=track.querySelector('figure');return card?card.getBoundingClientRect().width+14:160};
   prev.addEventListener('click',()=>track.scrollBy({left:-step(),behavior:'smooth'}));
   next.addEventListener('click',()=>track.scrollBy({left:step(),behavior:'smooth'}));
   const update=()=>{
